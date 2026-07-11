@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard-app">
+      <aside class="sidebar">
+        <div class="brand">
+          <div class="brand-mark"><img src="pictures/logo.svg" /></div>
+          <span>Dashboard</span>
+        </div>
+
+        <nav class="sidebar-nav">
+          <a class="active" href="#"><img src="pictures/home.svg" />Home</a>
+          <a href="#"><img src="pictures/card-account-details.svg" />Profile</a>
+          <a href="#"
+            ><img src="pictures/message-check-outline.svg" />Messages</a
+          >
+          <a href="#"><img src="pictures/history.svg" />History</a>
+          <a href="#"><img src="pictures/format-list-checks.svg" />Tasks</a>
+          <a href="#"
+            ><img src="pictures/account-group-outline.svg" />Communities</a
+          >
+          <a href="#"><img src="pictures/cog.svg" />Settings</a>
+          <a href="#"><img src="pictures/help-box.svg" />Support</a>
+          <a href="#"><img src="pictures/shield-check-outline.svg" />Privacy</a>
+        </nav>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="topbar-start">
+            <div class="search-field">
+              <span class="search-icon"
+                ><img src="pictures/magnify.svg" alt="Search"
+              /></span>
+              <input type="search" placeholder="Search..." />
+            </div>
+          </div>
+
+          <div class="topbar-actions">
+            <button class="pill secondary">New</button>
+            <button class="pill secondary">Upload</button>
+            <button class="pill rune">Runes</button>
+            <button class="pill primary">Share</button>
+            <button class="icon-button" aria-label="Notifications">
+              <img src="pictures/bell.svg" alt="Notifications" />
+            </button>
+            <div class="profile-chip">
+              <span class="profile-avatar"
+                ><img src="pictures/profile.png" alt="Alex Mate"
+              /></span>
+              <span>Alex Mate</span>
+            </div>
+          </div>
+        </header>
+
+        <section class="hero-panel">
+          <div class="hero-panel-overlay"></div>
+          <div class="hero-profile">
+            <div class="hero-avatar">
+              <img src="pictures/profile.png" alt="Alex Mate" />
+            </div>
+            <div>
+              <p class="hero-label">Hi there,</p>
+              <h1>Alex Mate<span>@alex</span></h1>
+            </div>
+          </div>
+          <div class="hero-actions">
+            <button class="pill secondary">New</button>
+            <button class="pill secondary">Upload</button>
+            <button class="pill primary">Share</button>
+          </div>
+        </section>
+
+        <div class="layout-grid">
+          <section class="projects-panel">
+            <div class="section-header">
+              <h2>Your Projects</h2>
+            </div>
+
+            <div class="project-grid">
+              <article class="project-card">
+                <h3>Super Cool Project</h3>
+                <p>
+                  Sed tempus ut lacus ut scelerisque. Suspendisse sollicitudin
+                  nibh erat, id facilisis felis accumsan nec.
+                </p>
+                <div class="card-actions">
+                  <button><img src="pictures/heart.svg" /></button>
+                  <button><img src="pictures/eye.svg" /></button>
+                  <button><img src="pictures/share-variant.svg" /></button>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <h3>Less Cool Project</h3>
+                <p>
+                  Nullam condimentum ipsum ut luctus vehicula consectetur.
+                  Quisque sed dolor tincidunt, consectetur sapien et.
+                </p>
+                <div class="card-actions">
+                  <button><img src="pictures/heart.svg" /></button>
+                  <button><img src="pictures/eye.svg" /></button>
+                  <button><img src="pictures/share-variant.svg" /></button>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <h3>Impossible App</h3>
+                <p>
+                  In hac habitasse platea dictumst. Vivamus tempus rutrum arcu,
+                  a placerat velit sagittis id.
+                </p>
+                <div class="card-actions">
+                  <button><img src="pictures/heart.svg" /></button>
+                  <button><img src="pictures/eye.svg" /></button>
+                  <button><img src="pictures/share-variant.svg" /></button>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <h3>Easy Peasy App</h3>
+                <p>
+                  Etiam cursus eros ac efficitur fringilla. Vestibulum dignissim
+                  urna eget accumsan aliquam.
+                </p>
+                <div class="card-actions">
+                  <button><img src="pictures/heart.svg" /></button>
+                  <button><img src="pictures/eye.svg" /></button>
+                  <button><img src="pictures/share-variant.svg" /></button>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <h3>Ad Blocker</h3>
+                <p>
+                  Quisque eget rutrum nisl. Nam augue justo, cursus vitae metus
+                  vel, pharetra hendrerit felis.
+                </p>
+                <div class="card-actions">
+                  <button><img src="pictures/heart.svg" /></button>
+                  <button><img src="pictures/eye.svg" /></button>
+                  <button><img src="pictures/share-variant.svg" /></button>
+                </div>
+              </article>
+
+              <article class="project-card">
+                <h3>Money Maker</h3>
+                <p>
+                  Praesent convallis, libero quis congue elementum, nunc ante
+                  faucibus sapien, ac scelerisque tortor purus sit amet ex.
+                </p>
+                <div class="card-actions">
+                  <button><img src="pictures/heart.svg" /></button>
+                  <button><img src="pictures/eye.svg" /></button>
+                  <button><img src="pictures/share-variant.svg" /></button>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <aside class="right-panel">
+            <div class="panel-card">
+              <div class="panel-heading">
+                <h2>Announcements</h2>
+              </div>
+              <div class="panel-list">
+                <article>
+                  <h3>Site Maintenance</h3>
+                  <p>
+                    Vestibulum condimentum tellus lacus, in accumsan elit
+                    maximus ac.
+                  </p>
+                </article>
+                <article>
+                  <h3>Community Share Day</h3>
+                  <p>
+                    Nam vel lectus tincidunt, rutrum nulla eu, ornare libero.
+                  </p>
+                </article>
+                <article>
+                  <h3>Updated Privacy Policy</h3>
+                  <p>
+                    Phasellus efficitur nisi eget elit consectetur, eget
+                    tincidunt ante auctor.
+                  </p>
+                </article>
+              </div>
+            </div>
+
+            <div class="panel-card trending-card">
+              <div class="panel-heading">
+                <h2>Trending</h2>
+              </div>
+              <ul class="trending-list">
+                <li>
+                  <span class="avatar avatar-small"
+                    ><img src="pictures/peacebuilder.png"
+                  /></span>
+                  <div>
+                    <strong>@tegan</strong>
+                    <p>World Peace Builder</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="avatar avatar-small"
+                    ><img src="pictures/supercool.png"
+                  /></span>
+                  <div>
+                    <strong>@morgan</strong>
+                    <p>Super Cool Project</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="avatar avatar-small"
+                    ><img src="pictures/lifechanging.png"
+                  /></span>
+                  <div>
+                    <strong>@kendall</strong>
+                    <p>Life Changing App</p>
+                  </div>
+                </li>
+                <li>
+                  <span class="avatar avatar-small"
+                    ><img src="pictures/profile.png"
+                  /></span>
+                  <div>
+                    <strong>@alex</strong>
+                    <p>No Traffic Maker</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
